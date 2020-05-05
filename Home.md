@@ -5,12 +5,18 @@ Welcome to the DocIntegrity wiki!
 1. Certificação do formato PDF, ver abaixo anexo "PDFchecker report", obtido de https://www.datalogics.com/products/pdf-tools/pdf-checker/
 2. Integridade final, se houver registro, https://uniproof.com.br#doublesha256
 
-3. Confira a validade das chaves ICP-Brasil das assinaturas do documento (atualmente não confere timestamp da assinatura). https://pbad.labsec.ufsc.br/icpedu/
+3. Confira a validade das chaves ICP-Brasil das assinaturas do documento (atualmente não confere timestamp da assinatura). https://pbad.labsec.ufsc.br/icpedu/ ou https://validator.docusign.com/
 
 ## Fundamentos
 
 * https://e.ufsc.br/2017/07/25/guia-da-certificado-digital-na-ufsc/
 * https://e.ufsc.br/ajuda/como-assinar-digitalmente-um-documento-digitalizado-para-dar-confere-com-original/
+* Para universidades federais, https://e.ufsc.br/
+
+Tutoriais:
+* https://support.docusign.com/br/articles/Como-validar-meus-documentos-assinados-digitalmente
+* https://e.ufsc.br/2019/08/16/verificador-de-conformidade-de-assinaturas-digitais-na-ufsc/
+* ...
 
 ------
 
