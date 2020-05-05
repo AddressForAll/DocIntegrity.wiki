@@ -2,6 +2,8 @@ Welcome to the DocIntegrity wiki!
 
 ## Lembretes sobre certificação
 
+Nosso primeiro documento assinado foi a ata de fundação, http://addressforall.org/_private/A4A-colecao2020-04-v6~assinado.pdf
+
 1. Certificação do formato PDF, ver abaixo anexo "PDFchecker report", obtido de https://www.datalogics.com/products/pdf-tools/pdf-checker/
 2. Integridade final, se houver registro, https://uniproof.com.br#doublesha256
 
@@ -12,6 +14,7 @@ Welcome to the DocIntegrity wiki!
 * https://e.ufsc.br/2017/07/25/guia-da-certificado-digital-na-ufsc/
 * https://e.ufsc.br/ajuda/como-assinar-digitalmente-um-documento-digitalizado-para-dar-confere-com-original/
 * Para universidades federais, https://e.ufsc.br/
+* Lembrete de que é possível conferir modelo de documento além da assinatura, o que talvez engesse mais do que resolva, vide o caso das receitas médicas https://assinaturadigital.iti.gov.br/
 
 Tutoriais:
 * https://support.docusign.com/br/articles/Como-validar-meus-documentos-assinados-digitalmente
