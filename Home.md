@@ -2,7 +2,9 @@ Welcome to the DocIntegrity wiki!
 
 ## Lembretes sobre certificação
 Comando que gera SHA256-double:
-`openssl dgst -sha256 -binary meuDocumento | openssl dgst -sha256`
+
+* por terminal Linux: `openssl dgst -sha256 -binary meuDocumento | openssl dgst -sha256`
+* por javascript online: https://uniproof.com.br/#doublesha256
 
 Nosso primeiro documento assinado foi a ata de fundação, http://addressforall.org/_private/A4A-colecao2020-04-v6~assinado.pdf
 
