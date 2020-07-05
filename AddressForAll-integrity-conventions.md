@@ -17,6 +17,15 @@ openssl dgst -sha256 -binary myFile.ext | openssl base64 -A
 
 
 
+You can also use xxd (comes with vim) to decode the hex, before passing it to base64:
+
+```sh
+(echo 0:; echo -n foo | sha256sum) | xxd -rp -l 16 | base64 
+```
+
+PS: cuidado, o sinal de igual `=` no final da hash é o esquema de preenchimento de casas vazias na base64, portanto deve ser mantido.
+
+
 ## Justificativas para não ser double
 O principal justificativa para o uso do "double" nos cartórios e no Bitcoin foi a garantia de sigilo. No Instituto AddressForAll, que prima pela transparência, todas as certificações são relativas a documentos públicos, de modo que até mesmo o tamanho do arquivo é incluso como metadado, não é segredo. Tendo isso em vista, são três motivos técnicos importantes que justificam a preferência pelo "hash puro" em detrimento do "double":
 
